@@ -17,8 +17,9 @@ body {
     padding-top: var(--navbar-height);
 }
 
-#navbar {
-    background-color: var(--background-blue);
+.sharp-corners,
+.sharp-corners * {
+    border-radius: 0;
 }
 
 h1,
@@ -59,7 +60,9 @@ a {
 
 /* Hero section */
 #hero {
-    height: 600px;
+    height: 300px;
+    /*width: 100%;*/
+    background-image: linear-gradient(white, rgb(86, 86, 175));
     position: relative;
 }
 
@@ -93,7 +96,7 @@ footer {
 
     /* vertically centre the hero text on all but the tiniest screens */
     .hero-text-container {
-        margin-top: 200px;
+        margin-top: 50px;
     }
 
     .hero-text-container>p {

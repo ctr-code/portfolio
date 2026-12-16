@@ -74,15 +74,10 @@ a {
     margin-top: 130px;
 }
 
-/* Contact section */
-form {
-    margin-top: 1.5rem;
-}
-
-.submit-button-container {
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
+.card-footer {
+    background-color: inherit;
+    border-top: none;
+    padding: var(--bs-card-spacer-y) var(--bs-card-spacer-x);
 }
 
 /* Footer */

@@ -12,8 +12,6 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
     <!-- stylesheet -->
     <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
-    <!-- Font-Awesome stylesheet -->
-    <link rel="stylesheet" href="vendor/font-awesome/css/all.min.css">
     <!-- Project stylesheet comes last -->
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -21,154 +19,128 @@
 <body>
     <a id="top" class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
 
-    <header id="hero">
-        <div class="hero-background"></div>
-        <div class="container">
-            <div class="row">
-                <div class="col-12 hero-text-container">
-                    <h1 class="display-4 fw-bold">Charles Reilly</h1>
-                    <p class="lead fs-md-1 subheading-colour text-center">Software Engineer</p>
-                </div>
+    <div class="container">
+        <header id="hero" class="row">
+            <div class="col-12 hero-text-container">
+                <h1 class="display-4 fw-bold">Charles Reilly</h1>
+                <p class="lead fs-md-1 ms-1 subheading-colour">Software Engineer</p>
             </div>
-        </div>
-    </header>
+        </header>
 
-    <!-- main element, acts as target for skip-to-content link -->
-    <main id="main-content">
+        <!-- main element, acts as target for skip-to-content link -->
+        <main id="main-content" class="row">
 
-        <!-- Projects section -->
-        <section id="projects" class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2>Recent Projects</h2>
-                </div>
-                <div class="col-12 col-lg-6 d-flex">
-                    <div class="card mb-3 sharp-corners">
-                        <!--<video controls loop src="assets/video/fiaw-demo.mp4" class="card-img-top"></video>-->
-                        <img src="assets/images/fiaw.webp" class="card-img-top" alt="reci.py website screenshot">
-                        <div class="card-body">
-                            <h3 class="card-title">Fix It at Work</h3>
-                            <p class="card-text">The winning project at the West Midlands Combined Authority/Cloud Crew
-                                AI hackathon.</p>
-                            <p class="card-text">A complete case management system for reporting and handling
-                                infrastructure issues at work.</p>
-                            <a href="https://fix-it-at-work-be1aa93b3989.herokuapp.com/"
-                                class="btn btn-outline-secondary" target="_blank" rel="noreferrer"
-                                aria-label="Fix It at Work site">Visit site</a>
-                            <a href="https://github.com/ctr-code/fix-it-at-work" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Fix It at Work repository">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 d-flex">
-                    <div class="card mb-3 sharp-corners">
-                        <img src="assets/images/reci-py.webp" class="card-img-top" alt="reci.py website screenshot">
-                        <div class="card-body">
-                            <h3 class="card-title">reci.py</h3>
-                            <p class="card-text">A recipe website for coders with user accounts, user submissions,
-                                favourites, admin approval and more.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://reci-py-93c536d719a2.herokuapp.com/" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="reci.py site">Visit site</a>
-                            <a href="https://github.com/ctr-code/reci.py" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="reci.py repository">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 d-flex">
-                    <div class="card mb-3 sharp-corners">
-                        <img src="assets/images/thor.webp" class="card-img-top"
-                            alt="The Heart of Ruritania website screenshot">
-                        <div class="card-body">
-                            <h3 class="card-title">The Heart of Ruritania</h3>
-                            <p class="card-text">A restaurant website with online booking and management features.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://ruritania-a4a079b504db.herokuapp.com/" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Heart of Ruritania site">Visit site</a>
-                            <a href="https://github.com/ctr-code/heart-of-ruritania" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Heart of Ruritania repository">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 d-flex">
-                    <div class="card mb-3 sharp-corners">
-                        <img src="assets/images/animal-match.webp" class="card-img-top"
-                            alt="Animal Match website screenshot">
-                        <div class="card-body">
-                            <h3 class="card-title">Animal Match</h3>
-                            <p class="card-text">A fun game for children where they select the correct animal picture
-                                from a description.</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://ctr-code.github.io/animal-match/index.html"
-                                class="btn btn-outline-secondary" target="_blank" rel="noreferrer"
-                                aria-label="Animal Match site">Visit site</a>
-                            <a href="https://github.com/ctr-code/animal-match" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Animal Match repository">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 d-flex">
-                    <div class="card mb-3 sharp-corners">
-                        <img src="assets/images/breakout.webp" class="card-img-top" alt="Breakout website screenshot">
-                        <div class="card-body">
-                            <h3 class="card-title">Breakout</h3>
-                            <p class="card-text">A proof of concept of an old-school breakout game using the Web
-                                Animations API.</p>
-                            <p class="card-text">Use the Z and X keys or touch the sides of the screen to move the bat.
-                            </p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://ctr-code.github.io/breakout/" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Breakout site">Visit site</a>
-                            <a href="https://github.com/ctr-code/breakout" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Breakout repository">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 d-flex">
-                    <div class="card mb-3 sharp-corners">
-                        <img src="assets/images/prevent.webp" class="card-img-top" alt="Prevent website screenshot">
-                        <div class="card-body">
-                            <h3 class="card-title">Prevent</h3>
-                            <p class="card-text">A one-page informational website on the government's Prevent strategy.
-                            </p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="https://ctr-code.github.io/prevent/" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Prevent site">Visit site</a>
-                            <a href="https://github.com/ctr-code/prevent" class="btn btn-outline-secondary"
-                                target="_blank" rel="noreferrer" aria-label="Prevent repository">GitHub</a>
-                        </div>
+            <div class="col-12">
+                <h2>Recent Projects</h2>
+            </div>
+            <div class="col-12 col-lg-6 d-flex">
+                <div class="card mb-3 sharp-corners">
+                    <!--<video controls loop src="assets/video/fiaw-demo.mp4" class="card-img-top"></video>-->
+                    <img src="assets/images/fiaw.webp" class="card-img-top" alt="reci.py website screenshot">
+                    <div class="card-body">
+                        <h3 class="card-title">Fix It at Work</h3>
+                        <p class="card-text">The winning project at the West Midlands Combined Authority/Cloud
+                            Crew
+                            AI hackathon.</p>
+                        <p class="card-text">A complete case management system for reporting and handling
+                            infrastructure issues at work.</p>
+                        <a href="https://fix-it-at-work-be1aa93b3989.herokuapp.com/" class="btn btn-outline-secondary"
+                            target="_blank" rel="noreferrer" aria-label="Fix It at Work site">Visit site</a>
+                        <a href="https://github.com/ctr-code/fix-it-at-work" class="btn btn-outline-secondary"
+                            target="_blank" rel="noreferrer" aria-label="Fix It at Work repository">GitHub</a>
                     </div>
                 </div>
             </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <!--
-    <footer class="site-footer">
-        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
-            <p class="mb-3 mb-md-0">© 2026 ctr-code</p>
-            <div class="social-links">
-                <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><i
-                        class="fab fa-facebook-f"></i></a>
-                <a href="https://x.com/" target="_blank" rel="noreferrer" aria-label="X"><i
-                        class="fab fa-x-twitter"></i></a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><i
-                        class="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i
-                        class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/ctr-code/portfolio" target="_blank" rel="noreferrer" aria-label="GitHub"><i
-                        class="fab fa-github"></i></a>
+            <div class="col-12 col-lg-6 d-flex">
+                <div class="card mb-3 sharp-corners">
+                    <img src="assets/images/reci-py.webp" class="card-img-top" alt="reci.py website screenshot">
+                    <div class="card-body">
+                        <h3 class="card-title">reci.py</h3>
+                        <p class="card-text">A recipe website for coders with user accounts, user submissions,
+                            favourites, admin approval and more.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://reci-py-93c536d719a2.herokuapp.com/" class="btn btn-outline-secondary"
+                            target="_blank" rel="noreferrer" aria-label="reci.py site">Visit site</a>
+                        <a href="https://github.com/ctr-code/reci.py" class="btn btn-outline-secondary" target="_blank"
+                            rel="noreferrer" aria-label="reci.py repository">GitHub</a>
+                    </div>
+                </div>
             </div>
-        </div>
-    </footer>
-    -->
+            <div class="col-12 col-lg-6 d-flex">
+                <div class="card mb-3 sharp-corners">
+                    <img src="assets/images/thor.webp" class="card-img-top"
+                        alt="The Heart of Ruritania website screenshot">
+                    <div class="card-body">
+                        <h3 class="card-title">The Heart of Ruritania</h3>
+                        <p class="card-text">A restaurant website with online booking and management features.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://ruritania-a4a079b504db.herokuapp.com/" class="btn btn-outline-secondary"
+                            target="_blank" rel="noreferrer" aria-label="Heart of Ruritania site">Visit site</a>
+                        <a href="https://github.com/ctr-code/heart-of-ruritania" class="btn btn-outline-secondary"
+                            target="_blank" rel="noreferrer" aria-label="Heart of Ruritania repository">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6 d-flex">
+                <div class="card mb-3 sharp-corners">
+                    <img src="assets/images/animal-match.webp" class="card-img-top"
+                        alt="Animal Match website screenshot">
+                    <div class="card-body">
+                        <h3 class="card-title">Animal Match</h3>
+                        <p class="card-text">A fun game for children where they select the correct animal
+                            picture
+                            from a description.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://ctr-code.github.io/animal-match/index.html" class="btn btn-outline-secondary"
+                            target="_blank" rel="noreferrer" aria-label="Animal Match site">Visit site</a>
+                        <a href="https://github.com/ctr-code/animal-match" class="btn btn-outline-secondary"
+                            target="_blank" rel="noreferrer" aria-label="Animal Match repository">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6 d-flex">
+                <div class="card mb-3 sharp-corners">
+                    <img src="assets/images/breakout.webp" class="card-img-top" alt="Breakout website screenshot">
+                    <div class="card-body">
+                        <h3 class="card-title">Breakout</h3>
+                        <p class="card-text">A proof of concept of an old-school breakout game using the Web
+                            Animations API.</p>
+                        <p class="card-text">Use the Z and X keys or touch the sides of the screen to move the
+                            bat.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://ctr-code.github.io/breakout/" class="btn btn-outline-secondary" target="_blank"
+                            rel="noreferrer" aria-label="Breakout site">Visit site</a>
+                        <a href="https://github.com/ctr-code/breakout" class="btn btn-outline-secondary" target="_blank"
+                            rel="noreferrer" aria-label="Breakout repository">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6 d-flex">
+                <div class="card mb-3 sharp-corners">
+                    <img src="assets/images/prevent.webp" class="card-img-top" alt="Prevent website screenshot">
+                    <div class="card-body">
+                        <h3 class="card-title">Prevent</h3>
+                        <p class="card-text">A one-page informational website on the government's Prevent
+                            strategy.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://ctr-code.github.io/prevent/" class="btn btn-outline-secondary" target="_blank"
+                            rel="noreferrer" aria-label="Prevent site">Visit site</a>
+                        <a href="https://github.com/ctr-code/prevent" class="btn btn-outline-secondary" target="_blank"
+                            rel="noreferrer" aria-label="Prevent repository">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
 
     <!-- Load the Bootstrap javascript -->
     <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>

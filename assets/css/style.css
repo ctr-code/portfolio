@@ -1,19 +1,13 @@
-@import url(https://fonts.bunny.net/css?family=rubik:300,400,700|inter:400,400i,700,700i);
-
 :root {
-    --primary-font: "Inter", sans-serif;
-    --secondary-font: "Rubik", sans-serif;
+    --primary-font: "Open Sans", Helvetica, "Helvetica Neue", Arial, sans-serif;
+    --secondary-font: "Open Sans", Helvetica, "Helvetica Neue", Arial, sans-serif;
 
-    --shield-dark: #17b22c;
-    --shield-light: #c0eac9;
-    --section-background: #dbdcde;
-    --gradient-end: #a4c2d1;
+    --page-background: #ebeff0;
 }
 
 body {
     font-family: var(--primary-font);
-    /* Leave room for the fixed navbar */
-    background-color: var(--gradient-end);
+    background-color: var(--page-background);
 }
 
 .sharp-corners,
@@ -25,15 +19,6 @@ h1,
 h2,
 h3 {
     font-family: var(--secondary-font);
-}
-
-h1,
-h2 {
-    text-align: center;
-}
-
-h1 {
-    text-transform: uppercase;
 }
 
 h2 {
@@ -48,13 +33,12 @@ h3 {
 section {
     padding: 1rem;
     margin: 2rem 0;
-    background: var(--section-background);
     /* When js is disabled, ensure that internal links aren't hidden behind navbar */
     scroll-margin-top: 80px;
 }
 
-a {
-    color: var(--shield-dark);
+.container {
+    background-color: white;
 }
 
 /* A button that is full-width until the screen reaches large (992px) */
@@ -63,56 +47,17 @@ a {
 }
 
 /* Hero section */
-.hero-background {
-    height: 300px;
-    width: 100%;
-    background-image: linear-gradient(white, var(--gradient-end));
-    position: absolute;
-    z-index: -1;
+#hero {
+    border-bottom: 1px black solid;
+    padding-top: 2.5rem;
+    padding-bottom: .5rem;
 }
 
-.hero-text-container {
-    margin-top: 1rem;
-}
-
-.hero-text-container>p {
-    margin-top: 130px;
-}
 
 .card-footer {
     background-color: inherit;
     border-top: none;
     padding: var(--bs-card-spacer-y) var(--bs-card-spacer-x);
-}
-
-/* Footer */
-footer {
-    padding: 1.25rem 0;
-    background: var(--background-blue);
-}
-
-/* Everything but the tiniest screens */
-@media screen and (min-width: 396px) {
-
-    /* vertically centre the hero text on all but the tiniest screens */
-    .hero-text-container {
-        margin-top: 50px;
-    }
-
-    .hero-text-container>p {
-        margin-top: auto;
-    }
-}
-
-/* Medium devices, tablets and up */
-@media screen and (min-width: 768px) {
-
-    /* move the hero image away from the right margin */
-    #hero {
-        background-position:
-            right 10rem top 0,
-            left center;
-    }
 }
 
 /* Large devices, small laptops and up */
